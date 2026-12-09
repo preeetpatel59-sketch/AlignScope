@@ -1,0 +1,5 @@
+torch
+numpy
+matplotlib
+datasets
+transformer_lens==3.9.0
